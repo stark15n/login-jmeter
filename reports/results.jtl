@@ -1,0 +1,2041 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1778649147950,1274,Login,401,Unauthorized,Login Group 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",803,235,20,20,https://fakestoreapi.com/auth/login,1274,0,150
+1778649147900,1324,Login,201,Created,Login Group 1-7,text,true,,924,241,20,20,https://fakestoreapi.com/auth/login,1324,0,154
+1778649147702,1522,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",797,235,20,20,https://fakestoreapi.com/auth/login,1522,0,268
+1778649147653,1570,Login,201,Created,Login Group 1-1,text,false,"The operation lasted too long: It took 1,570 milliseconds, but should not have lasted longer than 1,500 milliseconds.",928,235,20,20,https://fakestoreapi.com/auth/login,1570,0,316
+1778649147852,1372,Login,201,Created,Login Group 1-6,text,true,,916,235,20,20,https://fakestoreapi.com/auth/login,1372,0,139
+1778649148549,675,Login,201,Created,Login Group 1-20,text,true,,926,237,20,20,https://fakestoreapi.com/auth/login,675,0,150
+1778649147803,1421,Login,201,Created,Login Group 1-5,text,true,,925,237,20,20,https://fakestoreapi.com/auth/login,1421,0,167
+1778649147653,1570,Login,201,Created,Login Group 1-2,text,false,"The operation lasted too long: It took 1,570 milliseconds, but should not have lasted longer than 1,500 milliseconds.",922,241,20,20,https://fakestoreapi.com/auth/login,1570,0,316
+1778649147752,1472,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",801,235,20,20,https://fakestoreapi.com/auth/login,1472,0,218
+1778649148002,1253,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",803,235,20,20,https://fakestoreapi.com/auth/login,1253,0,158
+1778649148051,1302,Login,201,Created,Login Group 1-10,text,true,,933,237,20,20,https://fakestoreapi.com/auth/login,1302,0,145
+1778649148101,1279,Login,201,Created,Login Group 1-11,text,true,,916,235,20,20,https://fakestoreapi.com/auth/login,1278,0,137
+1778649148151,1287,Login,201,Created,Login Group 1-12,text,true,,918,241,20,20,https://fakestoreapi.com/auth/login,1286,0,139
+1778649148200,1280,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",799,235,20,20,https://fakestoreapi.com/auth/login,1280,0,139
+1778649148251,1239,Login,401,Unauthorized,Login Group 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",803,235,20,20,https://fakestoreapi.com/auth/login,1239,0,143
+1778649148300,1281,Login,201,Created,Login Group 1-15,text,true,,923,237,20,20,https://fakestoreapi.com/auth/login,1281,0,148
+1778649148349,1260,Login,201,Created,Login Group 1-16,text,true,,918,235,20,20,https://fakestoreapi.com/auth/login,1260,0,145
+1778649149231,410,Login,201,Created,Login Group 1-3,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649149231,412,Login,401,Unauthorized,Login Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649149231,415,Login,201,Created,Login Group 1-2,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649149231,415,Login,201,Created,Login Group 1-4,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649149231,415,Login,201,Created,Login Group 1-6,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649149231,415,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649149231,415,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649149231,418,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649149231,419,Login,201,Created,Login Group 1-8,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,419,0,0
+1778649148399,1268,Login,201,Created,Login Group 1-17,text,true,,920,241,20,20,https://fakestoreapi.com/auth/login,1268,0,152
+1778649149255,414,Login,201,Created,Login Group 1-9,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649148448,1241,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",799,235,20,20,https://fakestoreapi.com/auth/login,1241,0,145
+1778649149355,407,Login,201,Created,Login Group 1-10,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649148499,1271,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",807,235,20,20,https://fakestoreapi.com/auth/login,1271,0,139
+1778649149382,414,Login,201,Created,Login Group 1-11,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649149440,407,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",812,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649149481,406,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649149492,409,Login,201,Created,Login Group 1-14,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649149583,418,Login,201,Created,Login Group 1-15,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649149610,415,Login,201,Created,Login Group 1-16,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649149642,408,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649149647,405,Login,201,Created,Login Group 1-4,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649149647,406,Login,201,Created,Login Group 1-6,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649149644,409,Login,401,Unauthorized,Login Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649149647,407,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649149647,409,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649149650,408,Login,201,Created,Login Group 1-7,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649149646,414,Login,201,Created,Login Group 1-2,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649149651,412,Login,201,Created,Login Group 1-8,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649149667,411,Login,201,Created,Login Group 1-17,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649149669,414,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649149690,411,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649149771,403,Login,201,Created,Login Group 1-19,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,403,0,0
+1778649149763,414,Login,201,Created,Login Group 1-10,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649149797,418,Login,201,Created,Login Group 1-11,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649149848,410,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649149889,408,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649149902,416,Login,201,Created,Login Group 1-14,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649150008,419,Login,201,Created,Login Group 1-15,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,419,0,0
+1778649150025,409,Login,201,Created,Login Group 1-16,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649150053,405,Login,201,Created,Login Group 1-6,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649150052,406,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649150060,402,Login,201,Created,Login Group 1-2,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649150056,407,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649150054,410,Login,201,Created,Login Group 1-1,text,true,,927,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649150058,408,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649150051,416,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649150054,414,Login,201,Created,Login Group 1-20,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649150063,412,Login,201,Created,Login Group 1-8,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649150079,409,Login,201,Created,Login Group 1-17,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649150084,412,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649150102,411,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649150177,405,Login,201,Created,Login Group 1-10,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649150174,411,Login,201,Created,Login Group 1-19,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649150216,411,Login,201,Created,Login Group 1-11,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649150259,426,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,426,0,0
+1778649150298,407,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",810,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649150319,405,Login,201,Created,Login Group 1-14,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649150429,418,Login,201,Created,Login Group 1-15,text,true,,927,235,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649150434,413,Login,201,Created,Login Group 1-16,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649150458,400,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,400,0,0
+1778649150458,407,Login,401,Unauthorized,Login Group 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649150464,406,Login,201,Created,Login Group 1-5,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649150462,409,Login,201,Created,Login Group 1-2,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649150464,411,Login,201,Created,Login Group 1-1,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649150466,409,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649150469,407,Login,201,Created,Login Group 1-20,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649150467,417,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649150476,413,Login,201,Created,Login Group 1-8,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649150488,412,Login,201,Created,Login Group 1-17,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649150496,418,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649150513,409,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649150584,406,Login,201,Created,Login Group 1-10,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649150587,412,Login,201,Created,Login Group 1-19,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649150628,409,Login,201,Created,Login Group 1-11,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649150686,409,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649150706,409,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",808,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649150725,410,Login,201,Created,Login Group 1-14,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649150849,406,Login,201,Created,Login Group 1-15,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649150849,410,Login,201,Created,Login Group 1-16,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649150858,407,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649150865,406,Login,401,Unauthorized,Login Group 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649150871,407,Login,201,Created,Login Group 1-5,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649150873,411,Login,201,Created,Login Group 1-2,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649150876,408,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649150875,412,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649150875,412,Login,201,Created,Login Group 1-1,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649150886,416,Login,201,Created,Login Group 1-3,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649150889,415,Login,201,Created,Login Group 1-8,text,true,,925,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649150901,410,Login,201,Created,Login Group 1-17,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649150915,414,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649150922,411,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649151000,402,Login,201,Created,Login Group 1-19,text,true,,927,235,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649150992,413,Login,201,Created,Login Group 1-10,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649151037,409,Login,201,Created,Login Group 1-11,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649151096,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",808,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151115,417,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649151136,413,Login,201,Created,Login Group 1-14,text,true,,930,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649151257,412,Login,201,Created,Login Group 1-15,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649151265,409,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649151260,416,Login,201,Created,Login Group 1-16,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649151271,410,Login,401,Unauthorized,Login Group 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649151279,405,Login,201,Created,Login Group 1-5,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649151286,410,Login,201,Created,Login Group 1-2,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649151288,408,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151288,410,Login,401,Unauthorized,Login Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649151287,416,Login,201,Created,Login Group 1-20,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649151303,407,Login,201,Created,Login Group 1-3,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649151305,409,Login,201,Created,Login Group 1-8,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649151312,410,Login,201,Created,Login Group 1-17,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649151334,408,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151330,415,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649151407,405,Login,201,Created,Login Group 1-10,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649151403,413,Login,201,Created,Login Group 1-19,text,true,,926,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649151447,409,Login,201,Created,Login Group 1-11,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649151505,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151533,408,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151549,405,Login,201,Created,Login Group 1-14,text,true,,926,237,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649151674,407,Login,201,Created,Login Group 1-4,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649151681,404,Login,401,Unauthorized,Login Group 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649151676,409,Login,401,Unauthorized,Login Group 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649151671,417,Login,201,Created,Login Group 1-15,text,true,,913,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649151684,409,Login,201,Created,Login Group 1-5,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649151696,400,Login,201,Created,Login Group 1-2,text,true,,913,235,20,20,https://fakestoreapi.com/auth/login,400,0,0
+1778649151696,410,Login,201,Created,Login Group 1-7,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649151698,409,Login,401,Unauthorized,Login Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649151704,412,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649151714,411,Login,201,Created,Login Group 1-8,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649151711,415,Login,201,Created,Login Group 1-3,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649151722,411,Login,201,Created,Login Group 1-17,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649151742,408,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151745,413,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649151817,403,Login,201,Created,Login Group 1-19,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,403,0,0
+1778649151814,412,Login,201,Created,Login Group 1-10,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649151856,408,Login,201,Created,Login Group 1-11,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151914,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151942,408,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649151954,409,Login,201,Created,Login Group 1-14,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649152082,402,Login,201,Created,Login Group 1-4,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649152085,405,Login,201,Created,Login Group 1-6,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649152086,410,Login,401,Unauthorized,Login Group 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649152093,406,Login,201,Created,Login Group 1-5,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649152089,411,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649152097,413,Login,201,Created,Login Group 1-2,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649152107,409,Login,401,Unauthorized,Login Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649152106,410,Login,201,Created,Login Group 1-7,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649152117,417,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649152125,411,Login,201,Created,Login Group 1-8,text,true,,926,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649152126,414,Login,201,Created,Login Group 1-3,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649152133,408,Login,201,Created,Login Group 1-17,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649152151,410,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",808,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649152159,414,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649152228,404,Login,201,Created,Login Group 1-10,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649152221,411,Login,201,Created,Login Group 1-19,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649152265,409,Login,201,Created,Login Group 1-11,text,true,,931,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649152323,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649152352,408,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649152363,414,Login,201,Created,Login Group 1-14,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649152490,408,Login,201,Created,Login Group 1-6,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649152486,415,Login,201,Created,Login Group 1-4,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649152497,408,Login,401,Unauthorized,Login Group 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649152500,405,Login,201,Created,Login Group 1-15,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649152500,407,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649152511,412,Login,201,Created,Login Group 1-2,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649152516,409,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649152516,411,Login,201,Created,Login Group 1-1,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649152535,416,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649152537,418,Login,201,Created,Login Group 1-8,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649152541,414,Login,201,Created,Login Group 1-17,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649152541,421,Login,201,Created,Login Group 1-3,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,421,0,0
+1778649152561,411,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649152575,418,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649152633,404,Login,201,Created,Login Group 1-10,text,true,,932,237,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649152634,410,Login,201,Created,Login Group 1-19,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649152676,417,Login,201,Created,Login Group 1-11,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649152732,410,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649152761,410,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649152778,410,Login,201,Created,Login Group 1-14,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649152902,402,Login,201,Created,Login Group 1-4,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649152900,408,Login,201,Created,Login Group 1-6,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649152907,406,Login,201,Created,Login Group 1-5,text,true,,932,237,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649152905,423,Login,401,Unauthorized,Login Group 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,422,0,0
+1778649152906,424,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,424,0,0
+1778649152925,410,Login,201,Created,Login Group 1-7,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649152927,409,Login,401,Unauthorized,Login Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649152924,413,Login,201,Created,Login Group 1-2,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649152952,406,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649152956,410,Login,201,Created,Login Group 1-17,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649152958,414,Login,201,Created,Login Group 1-8,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649152962,412,Login,201,Created,Login Group 1-3,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649152972,414,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649152994,416,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649153045,400,Login,201,Created,Login Group 1-19,text,true,,925,235,20,20,https://fakestoreapi.com/auth/login,400,0,0
+1778649153038,412,Login,201,Created,Login Group 1-10,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649153095,409,Login,201,Created,Login Group 1-11,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649153143,407,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649153172,406,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",820,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649153189,411,Login,201,Created,Login Group 1-14,text,true,,930,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649153309,407,Login,201,Created,Login Group 1-6,text,true,,933,241,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649153307,412,Login,201,Created,Login Group 1-4,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649153313,408,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153331,405,Login,201,Created,Login Group 1-15,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649153329,409,Login,401,Unauthorized,Login Group 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649153336,409,Login,201,Created,Login Group 1-1,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649153337,408,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153335,411,Login,201,Created,Login Group 1-7,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649153359,415,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649153367,408,Login,201,Created,Login Group 1-17,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153372,411,Login,201,Created,Login Group 1-8,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649153374,415,Login,201,Created,Login Group 1-3,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649153386,410,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649153411,415,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649153451,403,Login,201,Created,Login Group 1-10,text,true,,925,235,20,20,https://fakestoreapi.com/auth/login,403,0,0
+1778649153445,414,Login,201,Created,Login Group 1-19,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649153504,409,Login,201,Created,Login Group 1-11,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649153551,406,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649153579,407,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649153601,416,Login,201,Created,Login Group 1-14,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649153718,409,Login,201,Created,Login Group 1-6,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649153722,408,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153720,411,Login,201,Created,Login Group 1-4,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649153736,408,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153739,408,Login,201,Created,Login Group 1-16,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153745,408,Login,201,Created,Login Group 1-1,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153745,408,Login,201,Created,Login Group 1-2,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153746,408,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649153775,411,Login,201,Created,Login Group 1-17,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649153774,417,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649153784,410,Login,201,Created,Login Group 1-8,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649153790,404,Login,201,Created,Login Group 1-3,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649153797,406,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649153827,422,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,422,0,0
+1778649153860,402,Login,201,Created,Login Group 1-19,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649153855,414,Login,201,Created,Login Group 1-10,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649153914,409,Login,201,Created,Login Group 1-11,text,true,,931,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649153958,411,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649153987,409,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649154018,410,Login,201,Created,Login Group 1-14,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154130,408,Login,201,Created,Login Group 1-6,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649154132,408,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649154130,410,Login,201,Created,Login Group 1-5,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154154,402,Login,201,Created,Login Group 1-2,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649154147,409,Login,201,Created,Login Group 1-16,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649154144,415,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649154154,409,Login,201,Created,Login Group 1-1,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649154154,409,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649154186,409,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649154195,409,Login,201,Created,Login Group 1-3,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649154191,413,Login,201,Created,Login Group 1-20,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649154195,413,Login,201,Created,Login Group 1-8,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649154203,408,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649154249,414,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649154269,401,Login,201,Created,Login Group 1-10,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,401,0,0
+1778649154263,410,Login,201,Created,Login Group 1-19,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154324,410,Login,201,Created,Login Group 1-11,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154370,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649154397,404,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649154429,411,Login,201,Created,Login Group 1-14,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649154540,407,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649154540,410,Login,201,Created,Login Group 1-4,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154540,410,Login,201,Created,Login Group 1-6,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154556,402,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649154556,410,Login,201,Created,Login Group 1-16,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154560,412,Login,201,Created,Login Group 1-15,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649154563,410,Login,201,Created,Login Group 1-1,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154563,411,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649154604,410,Login,201,Created,Login Group 1-20,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649154596,418,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649154608,411,Login,201,Created,Login Group 1-8,text,true,,929,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649154604,416,Login,201,Created,Login Group 1-3,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649154611,409,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649154671,403,Login,201,Created,Login Group 1-10,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,403,0,0
+1778649154663,414,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649154674,409,Login,201,Created,Login Group 1-19,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649154736,412,Login,201,Created,Login Group 1-11,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649154779,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649154801,411,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649154840,415,Login,201,Created,Login Group 1-14,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649154951,408,Login,201,Created,Login Group 1-5,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649154951,408,Login,401,Unauthorized,Login Group 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649154958,406,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649154951,415,Login,201,Created,Login Group 1-4,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649154967,411,Login,201,Created,Login Group 1-16,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649154973,411,Login,201,Created,Login Group 1-1,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649154975,412,Login,401,Unauthorized,Login Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649154973,415,Login,201,Created,Login Group 1-15,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649155016,407,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649155015,410,Login,201,Created,Login Group 1-17,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155020,410,Login,201,Created,Login Group 1-8,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155020,424,Login,201,Created,Login Group 1-3,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,424,0,0
+1778649155020,424,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,424,0,0
+1778649155075,414,Login,401,Unauthorized,Login Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649155077,417,Login,201,Created,Login Group 1-9,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649155084,410,Login,201,Created,Login Group 1-19,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155149,403,Login,201,Created,Login Group 1-11,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,403,0,0
+1778649155188,413,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649155213,411,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649155256,404,Login,201,Created,Login Group 1-14,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649155363,406,Login,201,Created,Login Group 1-6,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649155362,407,Login,201,Created,Login Group 1-5,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649155365,408,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649155366,409,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649155379,413,Login,201,Created,Login Group 1-16,text,true,,932,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649155385,410,Login,201,Created,Login Group 1-1,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155388,409,Login,201,Created,Login Group 1-7,text,true,,929,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649155388,415,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649155424,409,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649155426,413,Login,201,Created,Login Group 1-17,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649155431,412,Login,201,Created,Login Group 1-8,text,true,,925,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649155444,414,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649155444,415,Login,201,Created,Login Group 1-3,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649155489,409,Login,401,Unauthorized,Login Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649155495,412,Login,201,Created,Login Group 1-19,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649155494,414,Login,201,Created,Login Group 1-9,text,true,,914,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649155553,403,Login,201,Created,Login Group 1-11,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,403,0,0
+1778649155602,409,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649155625,406,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649155660,412,Login,201,Created,Login Group 1-14,text,true,,932,237,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649155771,407,Login,201,Created,Login Group 1-6,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649155771,409,Login,201,Created,Login Group 1-5,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649155773,409,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649155776,410,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155793,410,Login,201,Created,Login Group 1-16,text,true,,932,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155797,410,Login,201,Created,Login Group 1-7,text,true,,929,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155796,411,Login,201,Created,Login Group 1-1,text,true,,913,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649155804,414,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649155833,410,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155840,409,Login,201,Created,Login Group 1-17,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649155844,412,Login,201,Created,Login Group 1-8,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649155858,411,Login,201,Created,Login Group 1-18,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649155859,414,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649155899,410,Login,401,Unauthorized,Login Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649155907,411,Login,201,Created,Login Group 1-19,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649155909,413,Login,201,Created,Login Group 1-9,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649155957,402,Login,201,Created,Login Group 1-11,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649156011,410,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649156032,405,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649156072,413,Login,201,Created,Login Group 1-14,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649156180,411,Login,201,Created,Login Group 1-5,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649156180,411,Login,201,Created,Login Group 1-6,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649156183,409,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649156186,413,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649156204,411,Login,201,Created,Login Group 1-16,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649156208,410,Login,201,Created,Login Group 1-7,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649156209,412,Login,201,Created,Login Group 1-1,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649156219,416,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649156244,408,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",808,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649156250,411,Login,201,Created,Login Group 1-17,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649156258,410,Login,201,Created,Login Group 1-8,text,true,,913,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649156270,411,Login,201,Created,Login Group 1-18,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649156273,413,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649156310,411,Login,401,Unauthorized,Login Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649156318,410,Login,201,Created,Login Group 1-19,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649156323,414,Login,201,Created,Login Group 1-9,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649156359,401,Login,201,Created,Login Group 1-11,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,401,0,0
+1778649156422,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649156437,405,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649156486,403,Login,201,Created,Login Group 1-14,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,403,0,0
+1778649156594,406,Login,201,Created,Login Group 1-6,text,true,,929,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649156594,407,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649156594,409,Login,201,Created,Login Group 1-2,text,true,,931,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649156600,412,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649156616,408,Login,201,Created,Login Group 1-16,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649156621,408,Login,201,Created,Login Group 1-1,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649156619,410,Login,201,Created,Login Group 1-7,text,true,,913,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649156652,411,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649156636,427,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,427,0,0
+1778649156662,410,Login,201,Created,Login Group 1-17,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649156669,410,Login,201,Created,Login Group 1-8,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649156681,411,Login,201,Created,Login Group 1-18,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649156686,415,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649156728,402,Login,201,Created,Login Group 1-19,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,402,0,0
+1778649156722,413,Login,401,Unauthorized,Login Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649156738,415,Login,201,Created,Login Group 1-9,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649156760,409,Login,201,Created,Login Group 1-11,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649156832,407,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649156843,407,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649156889,412,Login,201,Created,Login Group 1-14,text,true,,926,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649157002,407,Login,201,Created,Login Group 1-6,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649157002,408,Login,201,Created,Login Group 1-5,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649157004,409,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649157012,411,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649157025,409,Login,201,Created,Login Group 1-16,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649157031,408,Login,201,Created,Login Group 1-1,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649157031,409,Login,201,Created,Login Group 1-7,text,true,,929,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649157063,413,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649157063,417,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649157072,410,Login,201,Created,Login Group 1-17,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649157079,413,Login,201,Created,Login Group 1-8,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649157092,416,Login,201,Created,Login Group 1-18,text,true,,929,241,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649157101,419,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,419,0,0
+1778649157132,407,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649157136,413,Login,201,Created,Login Group 1-10,text,true,,930,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649157155,414,Login,201,Created,Login Group 1-9,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649157169,409,Login,201,Created,Login Group 1-11,text,true,,937,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649157240,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649157251,408,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649157302,413,Login,201,Created,Login Group 1-14,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649157411,406,Login,201,Created,Login Group 1-6,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649157413,407,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649157413,408,Login,201,Created,Login Group 1-2,text,true,,929,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649157424,409,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649157435,408,Login,201,Created,Login Group 1-16,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649157440,409,Login,201,Created,Login Group 1-1,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649157441,408,Login,201,Created,Login Group 1-7,text,true,,931,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649157476,412,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649157483,412,Login,201,Created,Login Group 1-17,text,true,,930,237,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649157480,416,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649157492,414,Login,201,Created,Login Group 1-8,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649157508,410,Login,201,Created,Login Group 1-18,text,true,,915,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649157520,419,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,419,0,0
+1778649157539,411,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649157549,417,Login,201,Created,Login Group 1-10,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649157570,413,Login,201,Created,Login Group 1-9,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649157578,410,Login,201,Created,Login Group 1-11,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649157649,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649157659,415,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649157716,413,Login,201,Created,Login Group 1-14,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649157819,406,Login,201,Created,Login Group 1-6,text,true,,927,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649157821,407,Login,201,Created,Login Group 1-5,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649157822,411,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649157833,407,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",808,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649157844,410,Login,201,Created,Login Group 1-16,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649157858,410,Login,201,Created,Login Group 1-1,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649157858,416,Login,201,Created,Login Group 1-7,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649157889,416,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649157895,412,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649157896,413,Login,201,Created,Login Group 1-20,text,true,,926,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649157908,413,Login,201,Created,Login Group 1-8,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649157919,409,Login,201,Created,Login Group 1-18,text,true,,931,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649157939,417,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649157951,410,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649157966,415,Login,201,Created,Login Group 1-10,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649157988,409,Login,201,Created,Login Group 1-11,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649157985,414,Login,201,Created,Login Group 1-9,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649158058,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649158074,406,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649158130,414,Login,201,Created,Login Group 1-14,text,true,,916,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649158227,410,Login,201,Created,Login Group 1-6,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649158229,408,Login,201,Created,Login Group 1-5,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649158234,410,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649158240,410,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649158255,409,Login,201,Created,Login Group 1-16,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649158269,410,Login,201,Created,Login Group 1-1,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649158275,407,Login,201,Created,Login Group 1-7,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649158307,411,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649158305,415,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649158309,417,Login,201,Created,Login Group 1-20,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649158321,414,Login,201,Created,Login Group 1-8,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649158328,410,Login,201,Created,Login Group 1-18,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649158356,415,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649158362,410,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649158381,413,Login,201,Created,Login Group 1-10,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649158397,410,Login,201,Created,Login Group 1-11,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649158399,413,Login,201,Created,Login Group 1-9,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649158467,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649158481,406,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649158544,413,Login,201,Created,Login Group 1-14,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649158639,406,Login,201,Created,Login Group 1-6,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649158640,405,Login,201,Created,Login Group 1-5,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649158644,408,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649158651,406,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649158664,409,Login,201,Created,Login Group 1-16,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649158679,411,Login,201,Created,Login Group 1-1,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649158682,408,Login,201,Created,Login Group 1-7,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649158718,411,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649158720,416,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,416,0,0
+1778649158727,411,Login,201,Created,Login Group 1-20,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649158736,410,Login,201,Created,Login Group 1-8,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649158738,408,Login,201,Created,Login Group 1-18,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649158773,407,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649158772,413,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649158794,408,Login,201,Created,Login Group 1-10,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649158808,409,Login,201,Created,Login Group 1-11,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649158813,413,Login,201,Created,Login Group 1-9,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649158875,410,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649158887,404,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,404,0,0
+1778649158957,411,Login,201,Created,Login Group 1-14,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649159047,406,Login,201,Created,Login Group 1-6,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649159047,408,Login,201,Created,Login Group 1-5,text,true,,913,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649159053,407,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649159058,406,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649159073,408,Login,201,Created,Login Group 1-16,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649159090,411,Login,201,Created,Login Group 1-7,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649159138,414,Login,201,Created,Login Group 1-20,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649159136,418,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649159130,425,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,425,0,0
+1778649159090,465,Login,201,Created,Login Group 1-1,text,true,,925,235,20,20,https://fakestoreapi.com/auth/login,465,0,0
+1778649159146,410,Login,201,Created,Login Group 1-18,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649159182,407,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649159186,417,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649159203,411,Login,201,Created,Login Group 1-10,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649159218,408,Login,201,Created,Login Group 1-11,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649159227,458,Login,201,Created,Login Group 1-9,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,458,0,0
+1778649159146,539,Login,201,Created,Login Group 1-8,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,539,0,0
+1778649159286,413,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649159291,408,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649159370,412,Login,201,Created,Login Group 1-14,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649159458,408,Login,201,Created,Login Group 1-6,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649159457,412,Login,201,Created,Login Group 1-5,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649159460,410,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649159464,406,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649159482,410,Login,201,Created,Login Group 1-16,text,true,,914,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649159502,410,Login,201,Created,Login Group 1-7,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649159555,407,Login,201,Created,Login Group 1-1,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649159555,409,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649159556,409,Login,201,Created,Login Group 1-18,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649159603,458,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,458,0,0
+1778649159626,437,Login,201,Created,Login Group 1-11,text,true,,930,237,20,20,https://fakestoreapi.com/auth/login,437,0,0
+1778649159555,508,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,508,0,0
+1778649159589,474,Login,201,Created,Login Group 1-19,text,true,,925,241,20,20,https://fakestoreapi.com/auth/login,474,0,0
+1778649159552,511,Login,201,Created,Login Group 1-20,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,511,0,0
+1778649159614,449,Login,401,Unauthorized,Login Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,449,0,0
+1778649159687,415,Login,201,Created,Login Group 1-9,text,true,,917,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649159687,417,Login,201,Created,Login Group 1-8,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649159699,405,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649159699,408,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649159782,413,Login,201,Created,Login Group 1-14,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649159868,408,Login,201,Created,Login Group 1-6,text,true,,925,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649159870,409,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649159870,411,Login,201,Created,Login Group 1-5,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649159870,411,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649159893,411,Login,201,Created,Login Group 1-16,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649159913,410,Login,201,Created,Login Group 1-7,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649159963,409,Login,201,Created,Login Group 1-1,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649159965,417,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,417,0,0
+1778649159964,418,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649160065,407,Login,201,Created,Login Group 1-11,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649160065,408,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649160065,408,Login,201,Created,Login Group 1-10,text,true,,927,241,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649160063,412,Login,201,Created,Login Group 1-3,text,true,,918,237,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160065,412,Login,201,Created,Login Group 1-15,text,true,,924,237,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160065,412,Login,401,Unauthorized,Login Group 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160104,405,Login,401,Unauthorized,Login Group 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649160107,406,Login,401,Unauthorized,Login Group 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,406,0,0
+1778649160103,412,Login,201,Created,Login Group 1-9,text,true,,919,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160104,412,Login,201,Created,Login Group 1-8,text,true,,917,241,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160196,413,Login,201,Created,Login Group 1-14,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,413,0,0
+1778649160280,407,Login,201,Created,Login Group 1-6,text,true,,925,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649160280,407,Login,201,Created,Login Group 1-4,text,true,,923,241,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649160281,407,Login,401,Unauthorized,Login Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649160281,408,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",800,235,20,20,https://fakestoreapi.com/auth/login,408,0,0
+1778649160305,410,Login,201,Created,Login Group 1-16,text,true,,928,237,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649160324,410,Login,201,Created,Login Group 1-7,text,true,,923,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649160382,409,Login,401,Unauthorized,Login Group 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,409,0,0
+1778649160373,418,Login,201,Created,Login Group 1-1,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,418,0,0
+1778649160382,410,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649160473,407,Login,201,Created,Login Group 1-19,text,true,,913,235,20,20,https://fakestoreapi.com/auth/login,407,0,0
+1778649160473,411,Login,201,Created,Login Group 1-11,text,true,,920,237,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649160473,411,Login,201,Created,Login Group 1-10,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649160477,412,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160475,414,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649160477,414,Login,201,Created,Login Group 1-20,text,true,,922,237,20,20,https://fakestoreapi.com/auth/login,414,0,0
+1778649160511,405,Login,201,Created,Login Group 1-13,text,true,,915,235,20,20,https://fakestoreapi.com/auth/login,405,0,0
+1778649160516,412,Login,401,Unauthorized,Login Group 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160513,415,Login,201,Created,Login Group 1-12,text,true,,921,241,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649160515,415,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,415,0,0
+1778649160610,410,Login,201,Created,Login Group 1-14,text,true,,926,237,20,20,https://fakestoreapi.com/auth/login,410,0,0
+1778649160688,412,Login,201,Created,Login Group 1-2,text,true,,919,241,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160688,412,Login,201,Created,Login Group 1-6,text,true,,921,235,20,20,https://fakestoreapi.com/auth/login,412,0,0
+1778649160689,411,Login,401,Unauthorized,Login Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649160689,411,Login,401,Unauthorized,Login Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",806,235,20,20,https://fakestoreapi.com/auth/login,411,0,0
+1778649160715,411,Login,201,Created,Login Group 1-16,text,true,,918,237,16,16,https://fakestoreapi.com/auth/login,411,0,0
+1778649160735,409,Login,201,Created,Login Group 1-7,text,true,,933,235,16,16,https://fakestoreapi.com/auth/login,408,0,0
+1778649160791,412,Login,401,Unauthorized,Login Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,15,15,https://fakestoreapi.com/auth/login,412,0,0
+1778649160792,411,Login,201,Created,Login Group 1-18,text,true,,921,241,15,15,https://fakestoreapi.com/auth/login,411,0,0
+1778649160793,414,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,15,15,https://fakestoreapi.com/auth/login,414,0,0
+1778649160881,408,Login,201,Created,Login Group 1-19,text,true,,920,237,14,14,https://fakestoreapi.com/auth/login,408,0,0
+1778649160885,412,Login,201,Created,Login Group 1-10,text,true,,917,241,14,14,https://fakestoreapi.com/auth/login,412,0,0
+1778649160885,413,Login,201,Created,Login Group 1-11,text,true,,915,235,14,14,https://fakestoreapi.com/auth/login,412,0,0
+1778649160889,413,Login,401,Unauthorized,Login Group 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",798,235,12,12,https://fakestoreapi.com/auth/login,413,0,0
+1778649160891,415,Login,201,Created,Login Group 1-20,text,true,,924,237,12,12,https://fakestoreapi.com/auth/login,415,0,0
+1778649160889,418,Login,401,Unauthorized,Login Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",794,235,12,12,https://fakestoreapi.com/auth/login,418,0,0
+1778649160917,420,Login,201,Created,Login Group 1-13,text,true,,923,235,10,10,https://fakestoreapi.com/auth/login,420,0,0
+1778649160929,408,Login,201,Created,Login Group 1-12,text,true,,929,241,10,10,https://fakestoreapi.com/auth/login,408,0,0
+1778649160928,413,Login,401,Unauthorized,Login Group 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,8,8,https://fakestoreapi.com/auth/login,413,0,0
+1778649160931,414,Login,401,Unauthorized,Login Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",802,235,7,7,https://fakestoreapi.com/auth/login,414,0,0
+1778649161021,411,Login,201,Created,Login Group 1-14,text,true,,924,237,6,6,https://fakestoreapi.com/auth/login,411,0,0
+1778649161126,411,Login,201,Created,Login Group 1-16,text,true,,933,235,5,5,https://fakestoreapi.com/auth/login,411,0,0
+1778649161203,411,Login,201,Created,Login Group 1-18,text,true,,921,241,4,4,https://fakestoreapi.com/auth/login,411,0,0
+1778649161207,410,Login,401,Unauthorized,Login Group 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",796,235,3,3,https://fakestoreapi.com/auth/login,410,0,0
+1778649161290,407,Login,401,Unauthorized,Login Group 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",804,235,2,2,https://fakestoreapi.com/auth/login,407,0,0
+1778649161302,415,Login,201,Created,Login Group 1-15,text,true,,920,237,1,1,https://fakestoreapi.com/auth/login,415,0,0

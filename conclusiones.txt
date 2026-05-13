@@ -1,0 +1,13 @@
+CONCLUSIONES
+
+1. Se implementó una prueba de carga utilizando Apache JMeter sobre el endpoint de login de FakeStoreAPI.
+
+2. El escenario fue configurado con 20 usuarios concurrentes y logró superar el objetivo mínimo requerido de 20 TPS, alcanzando aproximadamente 42.4 transacciones por segundo.
+
+3. El tiempo promedio de respuesta fue de 432 ms, cumpliendo satisfactoriamente el criterio establecido de máximo 1.5 segundos.
+
+4. Se observó una tasa de error del 40%, superior al máximo permitido del 3%.
+
+5. El porcentaje de error identificado está relacionado principalmente con credenciales inválidas provenientes del archivo CSV parametrizado y no necesariamente con problemas de rendimiento o estabilidad del servicio.
+
+6. A nivel de rendimiento, el servicio respondió de manera estable bajo la carga ejecutada, manteniendo tiempos de respuesta bajos incluso bajo concurrencia.
