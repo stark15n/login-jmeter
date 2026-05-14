@@ -38,7 +38,9 @@ jmeter -n \
 ```
 2. Visualizar el reporte desde Terminal
 
+```bash
 open reports/html-report/index.html
+```
 
 ---
 
